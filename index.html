@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Développeuse Web</title>
+    <!-- Police moderne Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">[Votre Prénom]<span>.dev</span></div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">Parcours</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+            </ul>
+            <button id="menu-btn" class="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Section Accueil (Hero) -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <span class="badge">Disponible pour opportunités • Dakar</span>
+            <h1>Bonjour, je suis <br><span class="highlight">[Votre Prénom Nom]</span></h1>
+            <p class="subtitle">Développeuse Web Front-End & Passionnée par les solutions numériques innovantes.</p>
+            <div class="hero-buttons">
+                <a href="#projets" class="btn btn-primary">Voir mes réalisations</a>
+                <a href="#contact" class="btn btn-secondary">Me contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos / Formation -->
+    <section id="apropos" class="section">
+        <div class="container">
+            <h2 class="section-title">Mon Parcours Académique</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Titulaire d'une <strong>Licence en Développement Web</strong> obtenue à l'<strong>Université Numérique Cheikh Hamidou Kane (UNCHK)</strong> et actuellement en <strong>Master</strong>, je conçois des interfaces web modernes, intuitives et dynamiques.</p>
+                    <p>Rigoureuse, autonome et dotée d'un fort esprit d'analyse, j'aime transformer des idées en applications concrètes grâce à un code propre et structuré.</p>
+                </div>
+                <div class="education-cards">
+                    <div class="edu-card">
+                        <span class="year">En cours</span>
+                        <h3>Master en Informatique / Web</h3>
+                        <p>Approfondissement en génie logiciel et architectures web.</p>
+                    </div>
+                    <div class="edu-card">
+                        <span class="year">Diplômée</span>
+                        <h3>Licence en Développement Web</h3>
+                        <p>Université Numérique Cheikh Hamidou Kane (UNCHK)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section bg-soft">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences Techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Intégration responsive, Flexbox, CSS Grid, animations douces et design moderne accessible sur mobile et ordinateur.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <h3>JavaScript (ES6+)</h3>
+                    <p>Manipulation avancée du DOM, gestion d'événements, structures de données (Tableaux & Objets), méthodes modernes (<code>.forEach</code>, <code>.filter</code>).</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3>Environnement & Outils</h3>
+                    <p>Maîtrise de Windows et Linux, bases de données relationnelles (SQL/MySQL), VS Code et méthodologies de résolution de problèmes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section">
+        <div class="container">
+            <h2 class="section-title">Mes Projets Récents</h2>
+            <p class="section-subtitle">Applications développées intégralement en HTML, CSS et JavaScript pur.</p>
+            
+            <!-- Filtres interactifs en JS -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button class="filter-btn" data-filter="js">JavaScript / Logique</button>
+                <button class="filter-btn" data-filter="web">Design & Web</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Projet 1 -->
+                <div class="project-card" data-category="js">
+                    <div class="project-tag">JavaScript • Objets & DOM</div>
+                    <h3>Gestionnaire de Budget Dynamique</h3>
+                    <p>Application interactive permettant d'ajouter des dépenses avec leurs montants, de les supprimer dynamiquement et de calculer le total en temps réel.</p>
+                    <div class="tech-stack">
+                        <span>HTML5</span><span>CSS3</span><span>JS ES6</span>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="project-card" data-category="js">
+                    <div class="project-tag">JavaScript • Tableaux</div>
+                    <h3>To-Do List Interactive</h3>
+                    <p>Gestionnaire de tâches quotidiennes avec ajout instantané, mise à jour dynamique de l'interface et filtrage pour la suppression.</p>
+                    <div class="tech-stack">
+                        <span>HTML5</span><span>CSS3</span><span>DOM</span>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-tag">Intégration Web</div>
+                    <h3>Site Vitrine Événementiel</h3>
+                    <p>Conception d'une interface élégante avec navigation fixe, effet glassmorphism, mise en page responsive et typographie soignée.</p>
+                    <div class="tech-stack">
+                        <span>HTML5</span><span>CSS3</span><span>Responsive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section bg-soft">
+        <div class="container contact-box">
+            <h2 class="section-title">Travaillons Ensemble</h2>
+            <p>Actuellement à la recherche d'une opportunité en tant que Développeuse Informatique à Dakar.</p>
+            <div class="contact-info">
+                <p>📍 Dakar, Sénégal</p>
+                <p>📧 <a href="mailto:[votre.email@exemple.com]">[votre.email@exemple.com]</a></p>
+                <p>📱 [Votre Numéro de Téléphone]</p>
+            </div>
+            <button id="copy-email-btn" class="btn btn-primary">Copier mon adresse e-mail</button>
+            <p id="copy-feedback" class="feedback-msg"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 [Votre Prénom Nom] — Réalisé avec passion en HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
