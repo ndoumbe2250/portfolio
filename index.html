@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Développeuse Web</title>
-    <!-- Police moderne Google Fonts -->
+    <title>Ndoumbé Ndiaye — Développeuse Web</title>
     <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +12,7 @@
     <!-- Barre de navigation -->
     <header>
         <nav class="navbar">
-            <div class="logo">[Votre Prénom]<span>.dev</span></div>
+            <div class="logo">Ndoumbé Ndiaye<span>.dev</span></div>
             <ul class="nav-links">
                 <li><a href="#accueil">Accueil</a></li>
                 <li><a href="#apropos">Parcours</a></li>
@@ -29,7 +28,7 @@
     <section id="accueil" class="hero">
         <div class="hero-content">
             <span class="badge">Disponible pour opportunités • Dakar</span>
-            <h1>Bonjour, je suis <br><span class="highlight">[Votre Prénom Nom]</span></h1>
+            <h1>Bonjour, je suis <br><span class="highlight">Ndoumbé Ndiaye</span></h1>
             <p class="subtitle">Développeuse Web Front-End & Passionnée par les solutions numériques innovantes.</p>
             <div class="hero-buttons">
                 <a href="#projets" class="btn btn-primary">Voir mes réalisations</a>
@@ -51,10 +50,10 @@
                     <div class="edu-card">
                         <span class="year">En cours</span>
                         <h3>Master en Informatique / Web</h3>
-                        <p>Approfondissement en génie logiciel et architectures web.</p>
+                        <p>Université Numérique Cheikh Hamidou Kane (UNCHK)</p>
                     </div>
                     <div class="edu-card">
-                        <span class="year">Diplômée</span>
+                        <span class="year">Diplômée (2025)</span>
                         <h3>Licence en Développement Web</h3>
                         <p>Université Numérique Cheikh Hamidou Kane (UNCHK)</p>
                     </div>
@@ -70,18 +69,18 @@
             <div class="skills-grid">
                 <div class="skill-card">
                     <div class="skill-icon">🎨</div>
-                    <h3>HTML5 & CSS3</h3>
-                    <p>Intégration responsive, Flexbox, CSS Grid, animations douces et design moderne accessible sur mobile et ordinateur.</p>
+                    <h3>HTML5, CSS3 & Bootstrap</h3>
+                    <p>Intégration responsive, Flexbox, CSS Grid, animations douces et interfaces modernes adaptées aux mobiles et ordinateurs.</p>
                 </div>
                 <div class="skill-card">
                     <div class="skill-icon">⚡</div>
-                    <h3>JavaScript (ES6+)</h3>
+                    <h3>JavaScript (ES6+) & jQuery</h3>
                     <p>Manipulation avancée du DOM, gestion d'événements, structures de données (Tableaux & Objets), méthodes modernes (<code>.forEach</code>, <code>.filter</code>).</p>
                 </div>
                 <div class="skill-card">
                     <div class="skill-icon">💻</div>
-                    <h3>Environnement & Outils</h3>
-                    <p>Maîtrise de Windows et Linux, bases de données relationnelles (SQL/MySQL), VS Code et méthodologies de résolution de problèmes.</p>
+                    <h3>Systèmes & Bases de Données</h3>
+                    <p>Bases de données relationnelles (MySQL), environnements Windows et Linux (Ubuntu via VirtualBox et WSL), Git et GitHub.</p>
                 </div>
             </div>
         </div>
@@ -93,7 +92,6 @@
             <h2 class="section-title">Mes Projets Récents</h2>
             <p class="section-subtitle">Applications développées intégralement en HTML, CSS et JavaScript pur.</p>
             
-            <!-- Filtres interactifs en JS -->
             <div class="filter-buttons">
                 <button class="filter-btn active" data-filter="all">Tous les projets</button>
                 <button class="filter-btn" data-filter="js">JavaScript / Logique</button>
@@ -103,31 +101,46 @@
             <div class="projects-grid">
                 <!-- Projet 1 -->
                 <div class="project-card" data-category="js">
-                    <div class="project-tag">JavaScript • Objets & DOM</div>
-                    <h3>Gestionnaire de Budget Dynamique</h3>
-                    <p>Application interactive permettant d'ajouter des dépenses avec leurs montants, de les supprimer dynamiquement et de calculer le total en temps réel.</p>
-                    <div class="tech-stack">
-                        <span>HTML5</span><span>CSS3</span><span>JS ES6</span>
+                    <div>
+                        <div class="project-tag">JavaScript • Objets & DOM</div>
+                        <h3>Gestionnaire de Budget Dynamique</h3>
+                        <p>Application interactive permettant d'ajouter des dépenses avec leurs montants, de les supprimer dynamiquement et de calculer le total en temps réel.</p>
+                    </div>
+                    <div>
+                        <div class="tech-stack" style="margin-bottom: 1rem;">
+                            <span>HTML5</span><span>CSS3</span><span>JS ES6</span>
+                        </div>
+                        <a href="https://github.io" target="_blank" style="color: #d65a7b; font-weight: 600; text-decoration: none; font-size: 0.9rem;">Voir la démo en ligne ↗</a>
                     </div>
                 </div>
 
                 <!-- Projet 2 -->
                 <div class="project-card" data-category="js">
-                    <div class="project-tag">JavaScript • Tableaux</div>
-                    <h3>To-Do List Interactive</h3>
-                    <p>Gestionnaire de tâches quotidiennes avec ajout instantané, mise à jour dynamique de l'interface et filtrage pour la suppression.</p>
-                    <div class="tech-stack">
-                        <span>HTML5</span><span>CSS3</span><span>DOM</span>
+                    <div>
+                        <div class="project-tag">JavaScript • Tableaux</div>
+                        <h3>To-Do List Interactive</h3>
+                        <p>Gestionnaire de tâches quotidiennes avec ajout instantané, mise à jour dynamique de l'interface et filtrage pour la suppression.</p>
+                    </div>
+                    <div>
+                        <div class="tech-stack" style="margin-bottom: 1rem;">
+                            <span>HTML5</span><span>CSS3</span><span>DOM</span>
+                        </div>
+                        <a href="https://github.io" target="_blank" style="color: #d65a7b; font-weight: 600; text-decoration: none; font-size: 0.9rem;">Voir la démo en ligne ↗</a>
                     </div>
                 </div>
 
                 <!-- Projet 3 -->
                 <div class="project-card" data-category="web">
-                    <div class="project-tag">Intégration Web</div>
-                    <h3>Site Vitrine Événementiel</h3>
-                    <p>Conception d'une interface élégante avec navigation fixe, effet glassmorphism, mise en page responsive et typographie soignée.</p>
-                    <div class="tech-stack">
-                        <span>HTML5</span><span>CSS3</span><span>Responsive</span>
+                    <div>
+                        <div class="project-tag">Intégration Web & Formulaire</div>
+                        <h3>Nfa Voyages — Agence de Voyage</h3>
+                        <p>Conception d'un site multi-pages (Accueil, Destinations, Contact) avec grille responsive, tableau de tarifs et validation de recherche en JavaScript.</p>
+                    </div>
+                    <div>
+                        <div class="tech-stack" style="margin-bottom: 1rem;">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <a href="https://github.io" target="_blank" style="color: #d65a7b; font-weight: 600; text-decoration: none; font-size: 0.9rem;">Voir la démo en ligne ↗</a>
                     </div>
                 </div>
             </div>
@@ -140,9 +153,9 @@
             <h2 class="section-title">Travaillons Ensemble</h2>
             <p>Actuellement à la recherche d'une opportunité en tant que Développeuse Informatique à Dakar.</p>
             <div class="contact-info">
-                <p>📍 Dakar, Sénégal</p>
-                <p>📧 <a href="mailto:[votre.email@exemple.com]">[votre.email@exemple.com]</a></p>
-                <p>📱 [Votre Numéro de Téléphone]</p>
+                <p>📍 Castor, Dakar, Sénégal</p>
+                <p>📧 <a href="mailto:nndoumbe377@gmail.com">nndoumbe377@gmail.com</a></p>
+                <p>📱 +221 76-240-95-11</p>
             </div>
             <button id="copy-email-btn" class="btn btn-primary">Copier mon adresse e-mail</button>
             <p id="copy-feedback" class="feedback-msg"></p>
@@ -150,7 +163,7 @@
     </section>
 
     <footer>
-        <p>© 2026 [Votre Prénom Nom] — Réalisé avec passion en HTML, CSS & JavaScript.</p>
+        <p>© 2026 Ndoumbé Ndiaye — Réalisé avec passion en HTML, CSS & JavaScript.</p>
     </footer>
 
     <script src="script.js"></script>
